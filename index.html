@@ -140,9 +140,8 @@ a.cv:hover{color:var(--ac)}
 @page{size:A4;margin:0}
 @media print{
   body{background:#fff;padding:8mm;display:block;min-height:0}
-  html,body{height:auto;overflow:visible}
-  .wrap{max-width:none;zoom:.86}
-  .card{box-shadow:0 0 0 .5px rgba(13,31,60,.12);border-radius:18px;animation:none;display:flex;flex-direction:column;min-height:calc(277mm / .86);break-inside:avoid;page-break-inside:avoid}
+  .wrap{max-width:none}
+  .card{box-shadow:0 0 0 .5px rgba(13,31,60,.12);border-radius:18px;animation:none;display:flex;flex-direction:column;min-height:278mm;break-inside:avoid}
   .body{flex:1}
   .save{display:none}
   *{animation:none!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -159,7 +158,7 @@ a.cv:hover{color:var(--ac)}
       <div class="photo-wrap">
         <div class="photo-ring">
           <span class="mono">AA</span>
-          <img id="pimg" src="https://raw.githubusercontent.com/DrIslambinalkhattab/pic/main/amira.png" alt="Amira Ahmed" style="position:absolute;inset:0" onerror="this.remove()">
+          <img id="pimg" src="https://raw.githubusercontent.com/DrIslambinalkhattab/pic/main/amira.png" alt="Amira Ahmed" style="position:absolute;inset:0;transform:scale(1.6);transform-origin:53% 33%" onerror="this.remove()">
           <div class="photo-badge">B.A.</div>
         </div>
       </div>
